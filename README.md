@@ -85,17 +85,12 @@ To develop four propositional logic sentences representing the rules of a \(4 \t
 ## Coding (Python Implementation)
 
 ```python
-# Wumpus World 4x4 Model Representation
-# Coordinates are (x, y) where x is column (1-4) and y is row (1-4)
-
 pits = {(3, 1), (3, 3), (4, 4)}
 breezes = {(2, 1), (4, 1), (3, 2), (2, 3), (4, 3), (3, 4)}
 wumpus = {(1, 3)}
 stenches = {(1, 2), (2, 3), (1, 4)}
 gold = {(2, 3)}
 
-
-# Helper predicates
 def P(x, y):
     return (x, y) in pits
 
@@ -115,8 +110,6 @@ def S(x, y):
 def OK(x, y):
     return not P(x, y) and not W(x, y)
 
-
-# Logical Operators
 def iff(a, b):
     return a == b
 
@@ -124,14 +117,12 @@ def iff(a, b):
 def implies(a, b):
     return (not a) or b
 
-
-# Four Propositional Logic Sentences
 r1 = (not P(1, 1)) and (not W(1, 1))
 r2 = iff(B(2, 1), (P(1, 1) or P(2, 2) or P(3, 1)))
 r3 = iff(S(1, 2), (W(1, 1) or W(2, 2) or W(1, 3)))
 r4 = implies((not P(2, 2)) and (not W(2, 2)), OK(2, 2))
 
-# Display Validation Results
+
 rules = [
     ("R1: ~P(1,1) ^ ~W(1,1)", r1),
     ("R2: B(2,1) <=> (P(1,1) v P(2,2) v P(3,1))", r2),
