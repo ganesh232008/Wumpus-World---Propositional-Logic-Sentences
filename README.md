@@ -46,7 +46,7 @@ To develop four propositional logic sentences representing the rules of a \(4 \t
   \[R_1: \neg P_{1,1} \land \neg W_{1,1}\]
 * **Validation:**
   * In the model, \((1,1)\) has no Pit (\(P_{1,1} = \text{False}\)) and no Wumpus (\(W_{1,1} = \text{False}\)).
-  * \(\neg(\text{False}) \land \neg(\text{False}) \equiv \text{True} \land \text{True} = \mathbf{\text{True}}\) ✅
+  * \(\neg(\text{False}) \land \neg(\text{False}) \equiv \text{True} \land \text{True} = \mathbf{\text{True}}\) 
 
 ---
 
@@ -57,7 +57,7 @@ To develop four propositional logic sentences representing the rules of a \(4 \t
 * **Validation:**
   * In the model, \((2,1)\) has a Breeze (\(B_{2,1} = \text{True}\)).
   * Adjacent squares: \(P_{1,1} = \text{False}\), \(P_{2,2} = \text{False}\), and \(P_{3,1} = \text{True}\).
-  * \(\text{True} \iff (\text{False} \lor \text{False} \lor \text{True}) \equiv \text{True} \iff \text{True} = \mathbf{\text{True}}\) ✅
+  * \(\text{True} \iff (\text{False} \lor \text{False} \lor \text{True}) \equiv \text{True} \iff \text{True} = \mathbf{\text{True}}\) 
 
 ---
 
@@ -68,7 +68,7 @@ To develop four propositional logic sentences representing the rules of a \(4 \t
 * **Validation:**
   * In the model, \((1,2)\) has a Stench (\(S_{1,2} = \text{True}\)).
   * Adjacent squares: \(W_{1,1} = \text{False}\), \(W_{2,2} = \text{False}\), and \(W_{1,3} = \text{True}\).
-  * \(\text{True} \iff (\text{False} \lor \text{False} \lor \text{True}) \equiv \text{True} \iff \text{True} = \mathbf{\text{True}}\) ✅
+  * \(\text{True} \iff (\text{False} \lor \text{False} \lor \text{True}) \equiv \text{True} \iff \text{True} = \mathbf{\text{True}}\) 
 
 ---
 
@@ -78,7 +78,7 @@ To develop four propositional logic sentences representing the rules of a \(4 \t
   \[R_4: (\neg P_{2,2} \land \neg W_{2,2}) \implies OK_{2,2}\]
 * **Validation:**
   * In the model, \((2,2)\) has no Pit (\(P_{2,2} = \text{False}\)), no Wumpus (\(W_{2,2} = \text{False}\)), and is safe (\(OK_{2,2} = \text{True}\)).
-  * \((\neg\text{False} \land \neg\text{False}) \implies \text{True} \equiv \text{True} \implies \text{True} = \mathbf{\text{True}}\) ✅
+  * \((\neg\text{False} \land \neg\text{False}) \implies \text{True} \equiv \text{True} \implies \text{True} = \mathbf{\text{True}}\) 
 
 ---
 
